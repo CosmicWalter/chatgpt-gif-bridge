@@ -1,2 +1,2 @@
 -r requirements.txt
-openai>=2,<3
+openai>=3.63.0,<4
